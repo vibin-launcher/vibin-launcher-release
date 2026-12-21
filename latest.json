@@ -1,8 +1,14 @@
 {
-    "version":  "1.3.8",
-    "url":  "https://github.com/vibin-launcher/vibin-launcher-release/releases/download/v1.3.8/VIBIN.Launcher.Setup-1.3.8.exe",
-    "sha256":  "9987d10ce1c080c01864426b4f614750b6109bf8da9819f383f0c7ae2e7d13e3",
-    "fileName":  "VIBIN.Launcher.Setup-1.3.8.exe",
-    "publishedAt":  "2026-11-25T18:45:21Z",
-    "notes":  "Retrait du forcage GC sequentiel ajoute en 1.3.7 : retour au comportement de lancement precedent, sans nouvel ajustement experimental. High process priority reste OFF par defaut et disponible dans les deux menus. Essais en jeu a confirmer ; ce rollback ne garantit pas la resolution des blocages preexistants."
+  "version": "1.4.0",
+  "url": "https://github.com/vibin-launcher/vibin-launcher-release/releases/download/v1.4.0/VIBIN.Launcher.Setup-1.4.0.exe",
+  "sha256": "4584dab7ba1cc33ae90311881bc02abf573e53605093bb7f02d08e54447b04c0",
+  "size": 154336428,
+  "notes": "# VIBIN Launcher\r\n\r\n**Le launcher a été réécrit :**\r\n\r\n- Même apparence, mêmes réglages, mêmes comptes, mêmes builds et mêmes thèmes : rien n'est à refaire.\r\n- Le backend n'est ouvert aux autres PC que si tu es dans un groupe VIBIN ou si tu actives « Autoriser les amis du réseau local ».\r\n\r\n**Nouveau :**\r\n\r\n- 1v1 sur la 21.51 : active « Combler » pour affronter un autre joueur VIBIN. Si quelqu'un part, le prochain joueur prend sa place.\r\n- Nouveau mode Quad Edit sur la 21.51.\r\n\r\n**Serveur de jeu :**\r\n\r\n- 15.30 : le plantage en partie est corrigé.\r\n- 36.20 : le serveur ne tourne plus au ralenti.\r\n- Builds sur un disque lent : le lancement attend plus longtemps au lieu d'abandonner.\r\n\r\n**Mises à jour :**\r\n\r\n- Elles sont maintenant signées, et passent par une autre route si GitHub ne répond pas.",
+  "publishedAt": "2026-12-21T15:16:30Z",
+  "fileName": "VIBIN.Launcher.Setup-1.4.0.exe",
+  "signature": {
+    "alg": "ES256",
+    "keyId": "vibin-2026",
+    "sig": "BMl7x1seZ4pTZjecz7Hl0xRvHRffb0fZ0sxnadMrj1Blq_cOMDP48tWhCH5WIvLaWmaa614xWlE9du-AeoOvfQ"
+  }
 }
