@@ -1,14 +1,14 @@
 {
-  "version": "1.4.1",
-  "url": "https://github.com/vibin-launcher/vibin-launcher-release/releases/download/v1.4.1/VIBIN.Launcher.Setup-1.4.1.exe",
-  "sha256": "f85c47ddeb35ce582a2190f63ef406cff1eb039ce72273b48976a07d672f92b9",
-  "size": 154581947,
-  "notes": "# VIBIN Launcher 1.4.1\r\n\r\n**Les DLL se mettent à jour toutes seules :**\r\n\r\n- Dès l'ouverture du launcher, puis pendant qu'il reste ouvert. Rien à faire à la main.\r\n- Internet coupé : il réessaie tout seul. Jeu ouvert : il attend que tu le fermes.\r\n- Une partie ne se lance plus avec d'anciennes DLL : le launcher finit d'abord la mise à jour.\r\n\r\n**Nouveau diagnostic (Paramètres → Diagnostics) :**\r\n\r\n- Il trouve ce qui ne va pas et le répare en un clic.\r\n- Quelque chose d'anormal ? Le launcher te propose un diagnostic : à toi de dire oui ou non.\r\n\r\n**Amis :**\r\n\r\n- Connexion entre amis plus stable.\r\n- Si tes amis ne peuvent pas te rejoindre, le launcher te le dit, et le diagnostic le répare.\r\n- Tu as déjà ton propre Tailscale ? VIBIN le met en pause quand il s'ouvre et le relance quand il se ferme, si tu es d'accord.\r\n\r\n**En jeu :**\r\n\r\n- Dans un groupe, chaque joueur garde son propre casier.",
-  "publishedAt": "2026-12-23T06:37:46Z",
-  "fileName": "VIBIN.Launcher.Setup-1.4.1.exe",
+  "version": "1.4.2",
+  "url": "https://github.com/vibin-launcher/vibin-launcher-release/releases/download/v1.4.2/VIBIN.Launcher.Setup-1.4.2.exe",
+  "sha256": "1e3751787898cb7720e87bdf5bfb4dbccbd129eb8e13a6240d6f25ab4795bc05",
+  "size": 154582638,
+  "notes": "# VIBIN Launcher 1.4.2\n\n**Tailscale reste dans VIBIN :**\n\n- VIBIN n'installe plus jamais Tailscale sur ton PC. Sa mise à jour automatique est coupée pour de bon.\n- Un Tailscale est apparu sur ton PC sans que tu l'installes ? Tu peux le retirer : Windows → Paramètres → Applications → Tailscale → Désinstaller. VIBIN n'en a pas besoin.",
+  "publishedAt": "2026-12-23T12:28:13Z",
+  "fileName": "VIBIN.Launcher.Setup-1.4.2.exe",
   "signature": {
     "alg": "ES256",
     "keyId": "vibin-2026",
-    "sig": "u_2_RcLo4KkIYlt-WCAQjkmTp7oxhlT61AktgT4e0qmJ9QP8LlOhP606OQAl5oTRPun-6lQ5M7jI-LKKu8Mndg"
+    "sig": "-K_4ctkSF6aXwkGtGy_nEFrGK0inVTPV3mbRBMgRsbH_EoOsLoa9R5clLasmBeI1kxQ0cs7Uby7RgVIDzTXLoA"
   }
 }
