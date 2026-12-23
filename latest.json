@@ -1,14 +1,14 @@
 {
-  "version": "1.4.2",
-  "url": "https://github.com/vibin-launcher/vibin-launcher-release/releases/download/v1.4.2/VIBIN.Launcher.Setup-1.4.2.exe",
-  "sha256": "1e3751787898cb7720e87bdf5bfb4dbccbd129eb8e13a6240d6f25ab4795bc05",
-  "size": 154582638,
-  "notes": "# VIBIN Launcher 1.4.2\n\n**Tailscale reste dans VIBIN :**\n\n- VIBIN n'installe plus jamais Tailscale sur ton PC. Sa mise à jour automatique est coupée pour de bon.\n- Un Tailscale est apparu sur ton PC sans que tu l'installes ? Tu peux le retirer : Windows → Paramètres → Applications → Tailscale → Désinstaller. VIBIN n'en a pas besoin.",
-  "publishedAt": "2026-12-23T12:28:13Z",
-  "fileName": "VIBIN.Launcher.Setup-1.4.2.exe",
+  "version": "1.4.3",
+  "url": "https://github.com/vibin-launcher/vibin-launcher-release/releases/download/v1.4.3/VIBIN.Launcher.Setup-1.4.3.exe",
+  "sha256": "472dd7eaebe096f2cc25e4d38a93100a861471491ef1b5a430a9867954ab16b9",
+  "size": 155332631,
+  "notes": "# VIBIN Launcher 1.4.3\n\n**L'installeur ferme tout tout seul :**\n\n- Launcher, backend, réseau, serveur de jeu caché : tout ce qui est lié à VIBIN est fermé avant l'installation. Plus de message « ferme ces applications et recommence ».\n- Si une partie VIBIN est ouverte, elle est fermée aussi : finis-la avant de lancer l'installeur.\n\n**Tailscale reste dans VIBIN :**\n\n- VIBIN n'installe plus jamais Tailscale sur ton PC. Sa mise à jour automatique est coupée pour de bon.\n- Un Tailscale est apparu sur ton PC sans que tu l'installes ? Tu peux le retirer : Windows → Paramètres → Applications → Tailscale → Désinstaller. VIBIN n'en a pas besoin.",
+  "publishedAt": "2026-12-23T12:56:40Z",
+  "fileName": "VIBIN.Launcher.Setup-1.4.3.exe",
   "signature": {
     "alg": "ES256",
     "keyId": "vibin-2026",
-    "sig": "-K_4ctkSF6aXwkGtGy_nEFrGK0inVTPV3mbRBMgRsbH_EoOsLoa9R5clLasmBeI1kxQ0cs7Uby7RgVIDzTXLoA"
+    "sig": "ywCbpWi2A5HIV1W5UUi-LQVqskZwq_AY4e9rPcG9xEbJdYVUlo98DQFeqeFJKf2it1P5Te5jPrj-_C5c6cqEhg"
   }
 }
