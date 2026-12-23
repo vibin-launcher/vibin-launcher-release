@@ -1,14 +1,14 @@
 {
-  "version": "1.4.3",
-  "url": "https://github.com/vibin-launcher/vibin-launcher-release/releases/download/v1.4.3/VIBIN.Launcher.Setup-1.4.3.exe",
-  "sha256": "472dd7eaebe096f2cc25e4d38a93100a861471491ef1b5a430a9867954ab16b9",
-  "size": 155332631,
-  "notes": "# VIBIN Launcher 1.4.3\n\n**L'installeur ferme tout tout seul :**\n\n- Launcher, backend, réseau, serveur de jeu caché : tout ce qui est lié à VIBIN est fermé avant l'installation. Plus de message « ferme ces applications et recommence ».\n- Si une partie VIBIN est ouverte, elle est fermée aussi : finis-la avant de lancer l'installeur.\n\n**Tailscale reste dans VIBIN :**\n\n- VIBIN n'installe plus jamais Tailscale sur ton PC. Sa mise à jour automatique est coupée pour de bon.\n- Un Tailscale est apparu sur ton PC sans que tu l'installes ? Tu peux le retirer : Windows → Paramètres → Applications → Tailscale → Désinstaller. VIBIN n'en a pas besoin.",
-  "publishedAt": "2026-12-23T12:56:40Z",
-  "fileName": "VIBIN.Launcher.Setup-1.4.3.exe",
+  "version": "1.4.4",
+  "url": "https://github.com/vibin-launcher/vibin-launcher-release/releases/download/v1.4.4/VIBIN.Launcher.Setup-1.4.4.exe",
+  "sha256": "5603de890df8cb2ffc02fe875f0d29636a6c7b23d63629f8b5ac78fc4d85831f",
+  "size": 155369350,
+  "notes": "# VIBIN Launcher 1.4.4\n\n**1v1 (21.51) : plus jamais coincé dans le chargement**\n\n- Le chargement chez l'autre joueur dure trop longtemps ? La recherche continue pendant ce temps. Quelqu'un d'autre est trouvé : tu vas chez lui. Personne : la partie se lance sur ta propre carte.\n- Un hôte chez qui on n'arrive pas à entrer est évité pendant quelques minutes.\n\n**Moins de plantages :**\n\n- 21.51 : plantages au changement de carte, au retour au lobby et après dix minutes de jeu.\n- 22.00 : même correctif de chargement que la 21.51.\n- 14.60, 17.50 et versions plus anciennes : le serveur ne s'arrête plus tout seul quand il attend le début de la partie.\n- Beaucoup de versions, de la 16.40 à la 38.00 : objets perdus au ramassage, équipes, pose des constructions, blocages du jeu.\n\n**Et aussi :**\n\n- La boutique s'affiche de nouveau quand le jeu est en anglais.\n- Les mods qui ont leur propre connexion (Retrac V3 en 14.60, par exemple) l'utilisent seulement quand ils sont installés dans la version lancée.\n\nLes DLL du jeu se mettent à jour toutes seules à l'ouverture du launcher. Un souci en jeu ? Paramètres → Diagnostics.",
+  "publishedAt": "2026-12-23T21:42:03Z",
+  "fileName": "VIBIN.Launcher.Setup-1.4.4.exe",
   "signature": {
     "alg": "ES256",
     "keyId": "vibin-2026",
-    "sig": "ywCbpWi2A5HIV1W5UUi-LQVqskZwq_AY4e9rPcG9xEbJdYVUlo98DQFeqeFJKf2it1P5Te5jPrj-_C5c6cqEhg"
+    "sig": "MdOzRh3_ITBZsH1Gg3HVsfymaAr5k__OBmIAj-HD5uAsRSdd6QQ6YPy1b6GzxVfRF70teEUJ-NI8k3x9F0XbUQ"
   }
 }
